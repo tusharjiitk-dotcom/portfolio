@@ -59,11 +59,11 @@ const DATA = {
   ───────────────────────────────────────── */
   about: {
     heading: 'Engineer by training. Strategist by practice. Builder by instinct.',
-    body:    "I'm drawn to work that sits between disciplines - where engineering rigour meets strategy and ground-level execution. Three-institution gold medalist. Co-inventor on a published patent. 4 published research papers. Always building something that matters.",
+    body:    "I'm drawn to work that sits between disciplines - where engineering rigour meets strategy and ground-level execution. Top academic honours at three institutions. Co-inventor on a published patent. 4 published research papers. Always building something that matters.",
     highlights: [
      /* { row:'top',    num:'4.5+', title:'Cross-sector Experience',    desc:'GovTech · Automotive R&D · MBA · Engineering',                              color:'#1e3a8a', image:'https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&h=600&fit=crop&auto=format' },*/
        { row:'top',    num:'5+',   title:'Cross-sector Experience',    desc:'GovTech · Automotive R&D · MBA · Engineering',                              color:'#1e3a8a', image:'assets/images/About_CSExp.webp' },
-      { row:'top',    num:'3',    title:'Gold Medals',                desc:'IIMU Scholastic · IITK Top 7% · GBPUAT Vice-Chancellor\'s Gold',            color:'#92400e', image:'assets/images/About_Gold.webp' },
+      { row:'top',    num:'3',    title:'Academic Scholastic Honours',                desc:'IIMU Scholastic Gold · IITK Academic Excellence (Top 7%) · GBPUAT Vice-Chancellor\'s Gold',            color:'#92400e', image:'assets/images/About_Gold.webp' },
       { row:'top',    num:'',     title:'Digital Transformation',     desc:'Digital sectoral programmes at state scale - policy to Go-Live',   color:'#0f4c75', image:'assets/images/About_Digital.webp' },
       { row:'top',    num:'',     title:'AI Product Execution',       desc:'PRDs, Figma, vendor mgmt & A/B experiments - deployed at scale',           color:'#3b0764', image:'assets/images/About_AIproduct.webp' },
       { row:'bottom', num:'',     title:'Program Management',         desc:'Cross-functional R&D & GovTech programmes at Mahindra & Samagra',           color:'#064e3b', image:'assets/images/About_Program.webp' },
@@ -90,7 +90,7 @@ const DATA = {
       employmentType: 'Full-time',
       teamSize:       'Cross-functional',
       tags:     ['GovTech', 'Digital Transformation', 'AI/Product', 'Program Strategy', 'AgriTech', 'DPI', 'Change Management', 'PRD'],
-      summary:  'Driving mission-mode program management, digital transformation & AI product execution for large-scale government programmes — from policy to ground-level delivery at state scale.',
+      summary:  'Driving mission-mode program management, digital transformation & AI product execution for large-scale government programmes - from policy to ground-level delivery at state scale.',
       focusAreas: [
         { icon: '📊', label: 'Program Management' },
         { icon: '💻', label: 'Digital Public Infrastructure' },
@@ -99,14 +99,14 @@ const DATA = {
         { icon: '📈', label: 'Impact Measurement' },
       ],
       achievements: [
-        { icon: '🏛️', text: 'Drive large-scale change through state governance machinery across 74,000+ centres — cascaded goals, roles and reviews' },
+        { icon: '🏛️', text: 'Drive large-scale change through state governance machinery across 74,000+ centres - cascaded goals, roles and reviews' },
         { icon: '📊', text: 'Led a statewide third-party validation of 5.5 lakh children across 16,000+ centres in 6 weeks, with 3,850 assessors' },
         { icon: '👥', text: 'Partner the department secretary and senior state leadership on strategic decisions; lead a team of 3 program associates' },
         { icon: '📋', text: 'Built risk-mitigation plans, contingencies and trackers for statewide rollouts; districts holding monthly reviews rose from 12/30 to 26/30 in a month' },
-        { icon: '🐄', text: 'Owned On-Call AI, a doorstep artificial insemination booking platform, from PRD to statewide scale — now at 14 lakh+ bookings a year' },
+        { icon: '🐄', text: 'Owned a call-based doorstep service delivery platform for livestock from PRD to statewide scale - now at 14 lakh+ bookings a year' },
         { icon: '🥛', text: 'Led execution of a ₹1,500 Cr state dairy mission targeting 2× milk production by FY2030' },
         { icon: '💻', text: 'Scoped a ₹9 Cr, 8-module digital transformation for a state department, with SoWs, RFPs and a rollout plan' },
-        { icon: '🤖', text: 'Anchored the agriculture department\'s AI portfolio — 7+ use cases through a gated pilot-to-scale funnel' },
+        { icon: '🤖', text: 'Anchored the agriculture department\'s AI portfolio - 7+ use cases through a gated pilot-to-scale funnel' },
         { icon: '🌾', text: 'Designed the data strategy for a 92 lakh-farmer registry (10 linked databases, 3-tier verification) and optimised advisory delivery to 77 lakh+ farmers through 4 A/B experiments' },
       ],
     },
@@ -115,7 +115,7 @@ const DATA = {
       role:           'Deputy Manager, Product Development (R&D)',
       company:        'Mahindra & Mahindra Ltd · Swaraj Division',
       period:         'Jul 2018 - Feb 2022',
-      duration:       '3.5 years',
+      duration:       '3 years 8 months',
       icon:           '⚙️',
       logo:           'assets/images/logo-mahindra.png',
       type:           'full-time',
@@ -164,7 +164,6 @@ const DATA = {
       achievements: [
         { icon: '🎤', text: 'Workshops on Vehicle Dynamics, Automobile Mechanics, MATLAB, CATIA V5' },
         { icon: '⚖️', text: 'Judge, Baja SAE India 2021 & 2022 (virtual rounds)' },
-        { icon: '🌟', text: 'CAB Certified (Collaborate, Agile, Bold) - Harvard Manage Mentor' },
       ],
     },
   ],
@@ -192,16 +191,16 @@ const DATA = {
         { label: 'Program',  val: 'B.Tech'       },
       ],
       keyHighlights: [
-        'Vice-Captain, SAE SUPRA 2015 - F1 prototype team (25 members)',
-        'Technical Head, SAE BAJA 2016 - ATV prototype (12 members)',
+        'Vice-Captain & Technical Head, SAE SUPRA India 2015',
+        'Technical Head, SAE BAJA 2016 - ATV prototype (20 members)',
         'Published 2 research papers and secured 1st place in national CAD competitions (2014, 2015)',
       ],
       keyLearnings: ['Mechanical Design & Product Development', 'CAD / CATIA V5', 'Vehicle Dynamics', 'Design Validation & Testing', 'Team Leadership', 'Manufacturing Processes', 'Project Management'],
       focusAreas:   ['Automotive Engineering', 'Mechanical', 'Design', 'Manufacturing', 'SAE', 'Technical Leadership', 'CAD & Simulation', 'Research & Innovation'],
       details: [
         'Vice Chancellor\'s Gold Medal for being the Best Graduating Student of the batch',
-        'Vice-Captain, SAE SUPRA India 2015 leading a 25-member Formula Student team',
-        'Technical Head, BAJA SAE India 2016 leading a 12-member ATV design team',
+        'Vice-Captain & Technical Head, SAE SUPRA India 2015',
+        'Technical Head, BAJA SAE India 2016 leading a 20-member ATV design team',
         'Chairperson, SAEIndia Collegiate Club 2015-16',
         'Cadventure CAD Competition: 1st Place (2014, 2015)',
         'Innovention Paper Presentation: 2nd Place 2015',
@@ -215,7 +214,7 @@ const DATA = {
       field:    'Mechanical Engineering',
       school:   'IIT Kanpur',
       short:    'IITK',
-      period:   '2016 – 2018',
+      period:   '2016 - 2018',
       score:    'CPI: 10.0 / 10.0',
       badge:    'M.TECH',
       theme:    'gold',
@@ -362,7 +361,7 @@ const DATA = {
     },
     {
       "id": "oncall-ai",
-      "title": "On-Call AI - Doorstep Artificial Insemination Booking Platform",
+      "title": "Call-based Service Delivery Platform - Doorstep Artificial Insemination for Livestock",
       "category": "work",
       "result": "🚀 Live statewide · 14L+ bookings/yr",
       "featured": true,
@@ -373,26 +372,24 @@ const DATA = {
         "PRD",
         "Figma",
         "Sprint Planning",
-        "Livestock",
-        "Odisha"
+        "Livestock"
       ],
-      "summary": "Led product for On-Call AI (Artificial Insemination) - Odisha's centralised platform for booking doorstep AI services through the 155333 helpline, with OTP-verified delivery. Now live statewide at 14 lakh+ bookings a year.",
+      "summary": "Led product for a state's call-based platform for booking doorstep artificial insemination services for livestock farmers through a toll-free helpline, with OTP-verified delivery. Now live statewide at 14 lakh+ bookings a year.",
       "detail": {
-        "desc": "On-Call AI (Artificial Insemination) is a centralised service booking platform for livestock farmers in Odisha, run by the F&ARD Department under the LEAP programme. A farmer calls the 155333 helpline, the request becomes a ticket auto-assigned to the Gram Panchayat's AI technician, and the service is closed with the farmer's OTP. Piloted in Puri (July 2023), scaled to 10 districts (January 2024) and now live statewide. Owned the product roadmap: authored PRDs and the feature-wise scope for the web portal, AIT mobile app and helpline toolkit, built Figma wireframes, and drove sprint planning and vendor management. Technician incentives are paid quarterly against verified deliveries (5 rounds so far, ~₹27 lakh in round 5).",
-        "outcome": "14 lakh+ bookings a year, live statewide · 2,400+ technicians mapped · pregnancy-positive rate up from 28% to ~48% (as of Oct 2025)",
-        "link": "https://olrds.odisha.gov.in/en/on-call-ai/",
+        "desc": "A centralised, call-based service delivery platform for livestock farmers, run by a state animal husbandry department. A farmer calls a toll-free helpline, the request becomes a ticket auto-assigned to the local artificial insemination technician, and the service is closed with the farmer's OTP. Piloted in one district, scaled in phases and now live statewide. Owned the product roadmap: authored PRDs and the feature-wise scope for the web portal, technician mobile app and helpline toolkit, built Figma wireframes, and drove sprint planning and vendor management. Technicians are paid quarterly incentives against verified deliveries.",
+        "outcome": "14 lakh+ bookings a year, live statewide · 2,400+ technicians mapped · pregnancy-positive rate up from 28% to ~48%",
         "highlights": [
           {
             "label": "Organisation",
-            "val": "Samagra Governance (for F&ARD Dept, Odisha)"
+            "val": "Samagra Governance, for a state animal husbandry department"
           },
           {
             "label": "Scale",
-            "val": "14 lakh+ bookings a year, live statewide · 2,400+ technicians"
+            "val": "14 lakh+ bookings a year · 2,400+ technicians"
           },
           {
             "label": "Channel",
-            "val": "155333 helpline · OTP-verified closure"
+            "val": "Toll-free helpline · OTP-verified closure"
           },
           {
             "label": "Tools",
@@ -544,7 +541,7 @@ const DATA = {
     },
     {
       "id": "patent",
-      "title": "Hood Latch Assembly for Tractors - Patent",
+      "title": "Hood Latch Assembly for Vehicles - Patent",
       "category": "work",
       "result": "📜 Patent Published (2024)",
       "featured": true,
@@ -666,8 +663,8 @@ const DATA = {
         "link": "https://drive.google.com/file/d/1hDNItUndjsQESLupwowUguPAW_EaR6pn/view",
         "highlights": [
           {
-            "label": "Guide",
-            "val": "Industry Project - Codewave, IIM Udaipur"
+            "label": "Project",
+            "val": "Industry project with Codewave, IIM Udaipur"
           },
           {
             "label": "Client",
@@ -766,13 +763,13 @@ const DATA = {
       ],
       "summary": "Won 1st place at ProdXcelerate'24 (BITS Goa). Full product strategy for a quick-commerce platform.",
       "detail": {
-        "desc": "Developed an end-to-end product strategy for a quick-commerce platform — covering pain point identification, market sizing, competitive landscape, product roadmap, go-to-market plan, and 3-year financial projections. Presented and won against competing MBA teams at ProdXcelerate'24, organised by the Consulting Club and CEL, BITS Goa.",
-        "outcome": "🏆 1st Place — ProdXcelerate'24, BITS Goa",
+        "desc": "Developed an end-to-end product strategy for a quick-commerce platform - covering pain point identification, market sizing, competitive landscape, product roadmap, go-to-market plan, and 3-year financial projections. Presented and won against competing MBA teams at ProdXcelerate'24, organised by the Consulting Club and CEL, BITS Goa.",
+        "outcome": "🏆 1st Place - ProdXcelerate'24, BITS Goa",
         "link": "https://drive.google.com/file/d/1LqnL8wQ2IZOZlM1MYHfu5Lh1xPMbBoiS/view",
         "highlights": [
           {
             "label": "Competition",
-            "val": "ProdXcelerate'24 — BITS Goa"
+            "val": "ProdXcelerate'24 - BITS Goa"
           },
           {
             "label": "Result",
@@ -800,7 +797,7 @@ const DATA = {
       ],
       "summary": "Design Thinking-based product strategy to improve Rapido's safety and adoption among female urban users.",
       "detail": {
-        "desc": "Applied Design Thinking to redesign Rapido's experience for female users — empathy-led research including quantitative surveys, contextual interviews, and feasibility-impact balancing to identify safety gaps. Proposed a user-centric product feature set addressing safety, trust, and discoverability on the platform.",
+        "desc": "Applied Design Thinking to redesign Rapido's experience for female users - empathy-led research including quantitative surveys, contextual interviews, and feasibility-impact balancing to identify safety gaps. Proposed a user-centric product feature set addressing safety, trust, and discoverability on the platform.",
         "outcome": "Case Competition Participation",
         "link": "https://drive.google.com/file/d/1WYV7U4XXanRa5Z56-zfhs5nVaJsgILDO/view",
         "highlights": [
@@ -810,7 +807,7 @@ const DATA = {
           },
           {
             "label": "Method",
-            "val": "Design Thinking — Empathy → Ideate → Prototype"
+            "val": "Design Thinking - Empathy - Ideate - Prototype"
           },
           {
             "label": "Research",
@@ -838,15 +835,15 @@ const DATA = {
         "Product Roadmap",
         "GTM"
       ],
-      "summary": "End-to-end PM for a Gen-AI B2B EdTech platform — BMC, user personas, MOSCOW, roadmap, GTM, Agile implementation.",
+      "summary": "End-to-end PM for a Gen-AI B2B EdTech platform - BMC, user personas, MoSCoW, roadmap, GTM, Agile implementation.",
       "detail": {
-        "desc": "Two-course project for PicED — a Gen-AI B2B platform that turns complex teaching concepts into visuals, memes and animations for educators. Course 1, Product Management (IIM Udaipur, guide: Prof. Malthi Satish): user research (73% of educators said making visually appealing content takes too much effort), competitor and market analysis, Business Model Canvas, personas, MoSCoW feature prioritisation, low-fidelity wireframes, MVP, product roadmap, success metrics (DAU, NPS, retention, ARPU, MRR) and GTM strategy. Course 2, Agile & DevOps: a vocabulary-learning version with user segmentation and a pricing survey, run over 3 sprints with a Kanban board, story points, sprint backlogs, daily scrums and retrospectives on Miro.",
-        "outcome": "Full PM lifecycle deliverable — Strategy + Agile implementation",
+        "desc": "Two-course project for PicED - a Gen-AI B2B platform that turns complex teaching concepts into visuals, memes and animations for educators. Course 1, Product Management (IIM Udaipur, guide: Prof. Malthi Satish): user research (73% of educators said making visually appealing content takes too much effort), competitor and market analysis, Business Model Canvas, personas, MoSCoW feature prioritisation, low-fidelity wireframes, MVP, product roadmap, success metrics (DAU, NPS, retention, ARPU, MRR) and GTM strategy. Course 2, Agile & DevOps: a vocabulary-learning version with user segmentation and a pricing survey, run over 3 sprints with a Kanban board, story points, sprint backlogs, daily scrums and retrospectives on Miro.",
+        "outcome": "Full PM lifecycle deliverable - Strategy + Agile implementation",
         "link": "https://drive.google.com/file/d/15guY8D0Vj-kcsezJL1NhrcmxqJlmSftL/view",
         "highlights": [
           {
             "label": "Guide",
-            "val": "Malthi Satish, IIM Udaipur"
+            "val": "Prof. Malthi Satish, IIM Udaipur"
           },
           {
             "label": "Courses",
@@ -854,7 +851,7 @@ const DATA = {
           },
           {
             "label": "Methods",
-            "val": "BMC · MOSCOW · Kanban · Sprints · GTM"
+            "val": "BMC · MoSCoW · Kanban · Sprints · GTM"
           },
           {
             "label": "Market",
@@ -879,7 +876,7 @@ const DATA = {
       ],
       "summary": "AI-powered retail investment platform simplifying stock selection and portfolio optimisation for time-strapped investors.",
       "detail": {
-        "desc": "Conceptualised FinZo — a GenAI investment assistant for time-strapped retail investors, built around the persona 'Anita', a busy professional investing on friends' tips. Provides stock-selection insights, portfolio optimisation and risk profiling. Covered customer journey, Business Model Canvas, market research, feature prioritisation and roadmap, technical architecture (React / React Native, Node.js, PostgreSQL + Redis, AWS, Alpha Vantage and Plaid APIs), 5-year financial projections (30k users in year 1), GTM and valuation (₹6 Cr ask for 10% equity, ₹60 Cr post-money). Industry FinTech course project, IIM Udaipur (guide: Sriram Natarajan).",
+        "desc": "Conceptualised FinZo - a GenAI investment assistant for time-strapped retail investors, built around the persona 'Anita', a busy professional investing on friends' tips. Provides stock-selection insights, portfolio optimisation and risk profiling. Covered customer journey, Business Model Canvas, market research, feature prioritisation and roadmap, technical architecture (React / React Native, Node.js, PostgreSQL + Redis, AWS, Alpha Vantage and Plaid APIs), 5-year financial projections (30k users in year 1), GTM and valuation (₹6 Cr ask for 10% equity, ₹60 Cr post-money). Industry FinTech course project, IIM Udaipur (guide: Sriram Natarajan).",
         "outcome": "Full business plan + GTM deliverable",
         "link": "https://drive.google.com/file/d/12TeYRD8fd0uqm3CeOatCXmfKb4wZ4YTP/view",
         "highlights": [
@@ -916,19 +913,19 @@ const DATA = {
         "Pitch Deck",
         "Pet Care"
       ],
-      "summary": "Monthly protein-rich, preservative-free dog treats subscription brand — full investor pitch with market research and brand narrative.",
+      "summary": "Monthly protein-rich, preservative-free dog treats subscription brand - full investor pitch with market research and brand narrative.",
       "detail": {
-        "desc": "Conceived and pitched a D2C subscription brand for premium dog nutrition — monthly boxes of protein-rich, preservative-free treats (dehydrated chicken instead of preservatives). Told through a customer story ('Timi' and her dog 'Buddy'), with problem research, value against alternatives, marketing and traction plan, market analysis, financial projections, investment ask and an online store concept. Entrepreneurship course project, IIM Udaipur (guide: Prof. Rajesh Pandit).",
+        "desc": "Conceived and pitched a D2C subscription brand for premium dog nutrition - monthly boxes of protein-rich, preservative-free treats (dehydrated chicken instead of preservatives). Told through a customer story ('Timi' and her dog 'Buddy'), with problem research, value against alternatives, marketing and traction plan, market analysis, financial projections, investment ask and an online store concept. Entrepreneurship course project, IIM Udaipur (guide: Prof. Rajesh Pandit).",
         "outcome": "Investor-ready pitch deck + brand strategy",
         "link": "https://drive.google.com/file/d/1JFgKt0GMsYSR_uQwtMtWOyS5z1H7VzTf/view",
         "highlights": [
           {
             "label": "Guide",
-            "val": "Rajesh Pandit, IIM Udaipur"
+            "val": "Prof. Rajesh Pandit, IIM Udaipur"
           },
           {
             "label": "Model",
-            "val": "D2C Monthly Subscription — Pet Nutrition"
+            "val": "D2C Monthly Subscription - Pet Nutrition"
           },
           {
             "label": "Product",
@@ -954,19 +951,19 @@ const DATA = {
         "User Research",
         "Brand Strategy"
       ],
-      "summary": "Redesigned Colgate's brand and product ecosystem using Design Thinking — bundled oral hygiene solution addressing freshness and value needs.",
+      "summary": "Redesigned Colgate's brand and product ecosystem using Design Thinking - bundled oral hygiene solution addressing freshness and value needs.",
       "detail": {
         "desc": "Design Thinking course project, IIM Udaipur. Reframed the brief to 'a branding-based product and promotion strategy for Colgate Fresh for customers who value freshness'. Ran 8 user interviews with empathy maps, clustered insights into 9 themes and 3 key insights (value-conscious buyers want discount bundles; they want a complementary freshness range from a trusted brand; family habits make people stick to brands). Built the persona 'Ashok' and a POV/HMW, then ideated and prioritised a bundled oral-care kit: Colgate Max Fresh, a hybrid toothbrush with tongue cleaner, a germ-cleaning 'phantom candy', a flavoured freshness inhaler and a teeth wiper, promoted through family-themed TV ads.",
         "outcome": "Rebranding strategy + bundled product concept",
         "link": "https://drive.google.com/file/d/1JELtYNcKQYCNb0X5hRYPb9tyHdhGDLuO/view",
         "highlights": [
           {
-            "label": "Guide",
-            "val": "IIM Udaipur"
+            "label": "Course",
+            "val": "Design Thinking, IIM Udaipur"
           },
           {
             "label": "Framework",
-            "val": "Stanford Design Thinking — Empathise → Define → Ideate → Prototype"
+            "val": "Stanford Design Thinking - Empathise - Define - Ideate - Prototype"
           },
           {
             "label": "Deliverable",
@@ -996,7 +993,7 @@ const DATA = {
         "highlights": [
           {
             "label": "Guide",
-            "val": "Shaleen Gopal, IIM Udaipur"
+            "val": "Prof. Shaleen Gopal, IIM Udaipur"
           },
           {
             "label": "Tools",
@@ -1008,14 +1005,14 @@ const DATA = {
           },
           {
             "label": "Focal Firm",
-            "val": "Mahindra & Mahindra — 4-Wheeler Division"
+            "val": "Mahindra & Mahindra - 4-Wheeler Division"
           }
         ]
       }
     },
     {
       "id": "thesis",
-      "title": "Shape Evolution of Precipitates with Anisotropic Interfacial Energies - M.Tech Thesis",
+      "title": "Shape Evolution of Precipitates with Anisotropic Energies - M.Tech Thesis",
       "category": "engineering",
       "result": "📄 Journal Published",
       "featured": false,
@@ -1072,7 +1069,7 @@ const DATA = {
       ],
       "summary": "Vice-Captain & Technical Head. Designed, simulated and validated full F1 prototype chassis, suspension & steering. Paper published.",
       "detail": {
-        "desc": "Led a 25-member team as Vice-Captain and Technical Head at SAE SUPRA India 2015. Responsibilities spanned Chassis Design, CAE Analysis, Steering Geometry, Ergonomics, and overall design leadership — from concept through simulation, manufacturing, and validation. Modelled in CATIA V5 and SolidWorks; analysed in HyperMesh and SolidWorks Simulation. Design work covered the roll cage, steering system and impact attenuator. Wrote a chassis design report: a space-frame chassis built up from the suspension hard points in AISI 1018 steel, with front, side and rear impact analysis at 60 km/h using Euro NCAP inputs, torsional and bending analysis, and CFD on the bodywork for drag. Sponsored by JBM Group and Tata Motors. Research published in Imperial Journal of Interdisciplinary Research.",
+        "desc": "Led a 25-member team as Vice-Captain and Technical Head at SAE SUPRA India 2015. Responsibilities spanned Chassis Design, CAE Analysis, Steering Geometry, Ergonomics, and overall design leadership - from concept through simulation, manufacturing, and validation. Modelled in CATIA V5 and SolidWorks; analysed in HyperMesh and SolidWorks Simulation. Design work covered the roll cage, steering system and impact attenuator. Wrote a chassis design report: a space-frame chassis built up from the suspension hard points in AISI 1018 steel, with front, side and rear impact analysis at 60 km/h using Euro NCAP inputs, torsional and bending analysis, and CFD on the bodywork for drag. Sponsored by JBM Group and Tata Motors. Research published in Imperial Journal of Interdisciplinary Research.",
         "outcome": "Competition vehicle built + Research paper published",
         "link": "https://drive.google.com/file/d/0B5u_OTPvyacbeXlpRlNVNVBGVFk/view?resourcekey=0-9dUGRJx_NXt6l9q6n8CetQ",
         "highlights": [
@@ -1116,13 +1113,13 @@ const DATA = {
       ],
       "summary": "Technical Head overseeing all departments for national ATV buggy design, simulation, manufacturing and racing.",
       "detail": {
-        "desc": "Led the complete technical delivery of an All-Terrain Vehicle buggy for SAE BAJA India 2016 as Technical Head of a 20-member team — overseeing all engineering departments: chassis, drivetrain, suspension, brakes, and ergonomics. Designed in CATIA, Lotus Shark and ANSYS; built in the college workshop. Covered design, simulation, manufacturing, and race-day operations. Sponsored by JBM Group and Tata Motors.",
+        "desc": "Led the complete technical delivery of an All-Terrain Vehicle buggy for SAE BAJA India 2016 as Technical Head of a 20-member team - overseeing all engineering departments: chassis, drivetrain, suspension, brakes, and ergonomics. Designed in CATIA, Lotus Shark and ANSYS; built in the college workshop. Covered design, simulation, manufacturing, and race-day operations. Sponsored by JBM Group and Tata Motors.",
         "outcome": "ATV buggy built and competed nationally",
         "link": "https://drive.google.com/open?id=1QZC8dgOzfLZqzNeMz49WM1uF794Wv2ma",
         "highlights": [
           {
             "label": "Role",
-            "val": "Technical Head — All Departments"
+            "val": "Technical Head - All Departments"
           },
           {
             "label": "Team Size",
@@ -1134,7 +1131,7 @@ const DATA = {
           },
           {
             "label": "Year",
-            "val": "2016 — SAE BAJA India"
+            "val": "2016 - SAE BAJA India"
           },
           {
             "label": "Tools",
@@ -1359,7 +1356,7 @@ const DATA = {
       ],
       "summary": "Digital marketing strategy for Bewakoof.com targeting Gen Z and millennials, with personas, content pillars, a UGC campaign and AI-made creatives.",
       "detail": {
-        "desc": "Digital Marketing group project (3 milestones), IIM Udaipur. Built a digital marketing strategy for Bewakoof.com aimed at 18–35 year-olds: personas ('Trendy Tara', 'Casual Karan'), customer journey, content pillars (fashion, memes and pop culture, user-generated content, sustainability), a #BewakoofStyleChallenge UGC campaign, a metaverse styling concept and sample posts. Made reels, lookbooks and campaign creatives with AI tools (InVideo, DALL·E) and benchmarked Instagram presence against The Souled Store and Urban Monkey.",
+        "desc": "Digital Marketing group project (3 milestones), IIM Udaipur. Built a digital marketing strategy for Bewakoof.com aimed at 18-35 year-olds: personas ('Trendy Tara', 'Casual Karan'), customer journey, content pillars (fashion, memes and pop culture, user-generated content, sustainability), a #BewakoofStyleChallenge UGC campaign, a metaverse styling concept and sample posts. Made reels, lookbooks and campaign creatives with AI tools (InVideo, DALL·E) and benchmarked Instagram presence against The Souled Store and Urban Monkey.",
         "outcome": "Strategy deck + AI-generated campaign creatives",
         "link": "https://drive.google.com/file/d/1clExNRjwnFM81WyUrFyJzULlablS4AJo/view"
       }
@@ -1380,7 +1377,7 @@ const DATA = {
       ],
       "summary": "5C analysis, STP and marketing mix for Nothing's entry into the Indian smartphone market.",
       "detail": {
-        "desc": "Marketing Management project, Term 1, IIM Udaipur. Ran a 5C analysis, segmentation, targeting and positioning, and a marketing mix for Nothing in India, using Statista market data. Picked 'Pragmatics' (tech-savvy 25–40 year-olds earning ₹8L+ who value design, privacy and performance) as the target segment, defined points of difference and parity, and proposed value-based pricing and a promotion plan.",
+        "desc": "Marketing Management project, Term 1, IIM Udaipur. Ran a 5C analysis, segmentation, targeting and positioning, and a marketing mix for Nothing in India, using Statista market data. Picked 'Pragmatics' (tech-savvy 25-40 year-olds earning ₹8L+ who value design, privacy and performance) as the target segment, defined points of difference and parity, and proposed value-based pricing and a promotion plan.",
         "outcome": "Positioning strategy report",
         "link": "https://drive.google.com/file/d/16WtQWOBaMZR5xhevuZcPoN0HWJWLtKIK/view"
       }
@@ -1401,7 +1398,7 @@ const DATA = {
       ],
       "summary": "Policy review of measures to prepare Indian financial markets for wider INR internationalisation, focused on easing KYC for foreign portfolio investors.",
       "detail": {
-        "desc": "Group project (FTM course), IIM Udaipur, team of 7. Reviewed measures to strengthen Indian financial markets for wider INR internationalisation: FPI KYC and registration, onshore–offshore market integration, a 24x5 INR market, BISIP in INR and bond-index inclusion. Owned the KYC section: mapped SEBI vs RBI inconsistencies and paperwork bottlenecks for foreign portfolio investors, recommended digital KYC (digital signatures, SWIFT confirmation from global custodians, KYC at investment-manager level), and checked them against FTP 2023 and the SEBI Master Circular 2023.",
+        "desc": "Group project (FTM course), IIM Udaipur, team of 7. Reviewed measures to strengthen Indian financial markets for wider INR internationalisation: FPI KYC and registration, onshore-offshore market integration, a 24x5 INR market, BISIP in INR and bond-index inclusion. Owned the KYC section: mapped SEBI vs RBI inconsistencies and paperwork bottlenecks for foreign portfolio investors, recommended digital KYC (digital signatures, SWIFT confirmation from global custodians, KYC at investment-manager level), and checked them against FTP 2023 and the SEBI Master Circular 2023.",
         "outcome": "Policy recommendations deck",
         "link": "https://drive.google.com/file/d/1jqaM2VSWTPQIbTK-XAZPhDIWwzkJMCBa/view"
       }
@@ -1440,7 +1437,7 @@ const DATA = {
       ],
       "summary": "Individual case study: a data strategy and governance roadmap for a 50-country firm with 100+ unintegrated applications.",
       "detail": {
-        "desc": "Individual BDDO case study, IIM Udaipur. Writing as a consultant to Confianza, a firm in 50+ countries with 100+ unintegrated applications and high SG&A, diagnosed its poor data strategy (4–5 week quarterly close, manual reconciliation). Proposed rationalising applications by stability and usage, a single source of truth, master data management and a four-phase roadmap (discovery, planning, execution, institutionalisation) with a risk–reward matrix.",
+        "desc": "Individual BDDO case study, IIM Udaipur. Writing as a consultant to Confianza, a firm in 50+ countries with 100+ unintegrated applications and high SG&A, diagnosed its poor data strategy (4-5 week quarterly close, manual reconciliation). Proposed rationalising applications by stability and usage, a single source of truth, master data management and a four-phase roadmap (discovery, planning, execution, institutionalisation) with a risk-reward matrix.",
         "outcome": "One-page consulting case report",
         "link": "https://drive.google.com/file/d/1Ej2wyZQ1zAMySSADl0DHr4D9w-txm_QX/view"
       }
@@ -1475,7 +1472,7 @@ const DATA = {
     intro: 'Bars show depth of hands-on, professional use.',
     capabilities: [
       { name: 'Program & change management',   level: 4, keywords: 'Governance · SoW & RFP · vendors · stakeholders · adoption' },
-      { name: 'Engineering & R&D',             level: 4, keywords: 'DFMEA–DVP · stage-gate · CAD / CAE · XFEM modelling' },
+      { name: 'Engineering & R&D',             level: 4, keywords: 'DFMEA-DVP · stage-gate · CAD / CAE · XFEM modelling' },
       { name: 'Product management',            level: 3, keywords: 'PRDs · user research · prioritisation · roadmap & GTM' },
       { name: 'Digital transformation & AI',   level: 3, keywords: 'DT roadmaps · AI use cases · data strategy · AI agents' },
       { name: 'Data & analytics',              level: 3, keywords: 'Power BI · predictive models · segmentation · experiments' },
@@ -1586,7 +1583,7 @@ const DATA = {
     { icon: '🏅', name: 'Excellence Award, New Sheet Metal (NSM)',                 from: 'Mahindra & Mahindra'                            },
     { icon: '🏅', name: 'Divisional Excellence Award, Auto & Farm Sector (AFS)',  from: 'Mahindra Swaraj Division · presented by CEO'   },
     { icon: '🏅', name: 'SPOT Awards ×3 + Collaboration Award',                   from: 'Mahindra & Mahindra · 2019, 2020, 2021'        },
-    { icon: '🏅', name: '1st Place – Quicify Case',                               from: "ProdXcelerate'24, BITS Goa"                    },
+    { icon: '🏅', name: '1st Place - Quicify Case',                               from: "ProdXcelerate'24, BITS Goa"                    },
     { icon: '🏅', name: 'Cadventure 1st Place',                                   from: 'CAD design competition · GBPUAT (2014 & 2015)' },
   ],
 
@@ -1595,7 +1592,7 @@ const DATA = {
   ───────────────────────────────────────── */
   leadership: [
     { role: 'President',                                           org: 'Association of Mechanical Engineers, IIT Kanpur' },
-    { role: 'Chairperson (2015–16) · Programme Chair (2014–15)', org: 'SAEIndia Collegiate Club, GBPUAT'               },
+    { role: 'Chairperson (2015-16) · Programme Chair (2014-15)', org: 'SAEIndia Collegiate Club, GBPUAT'               },
     { role: 'Judge',                                               org: 'Baja SAE India 2021 & 2022 · Virtual Rounds'    },
     { role: 'SAE NIS Convention Representative',                   org: 'UPES, Dehradun'                                 },
     { role: 'Volunteer',                                           org: 'Science Education Models for Students'          },
@@ -1629,7 +1626,7 @@ const DATA = {
     // Engineering
     { name: 'AutoCAD (Basic to Advanced)',                                             issuer: 'Unknown',                                 year: '2013', cat: 'engineering',   url: ''                                                        },
     { name: 'CATIA V5 (Basic to Advanced)',                                            issuer: 'Unknown',                                 year: '2013', cat: 'engineering',   url: ''                                                        },
-    { name: 'Additive Manufacturing – Introduction',                                  issuer: 'Mahindra (internal learning)',             year: '2020', cat: 'engineering',   url: ''                                                        },
+    { name: 'Additive Manufacturing - Introduction',                                  issuer: 'Mahindra (internal learning)',             year: '2020', cat: 'engineering',   url: ''                                                        },
     { name: 'Basics of Automotive Ergonomics',                                        issuer: 'Mahindra Technical Academy',               year: '2020', cat: 'engineering',   url: ''                                                        },
     { name: 'Introduction to Body Systems & Subsystems',                              issuer: 'Mahindra Technical Academy',               year: '2020', cat: 'engineering',   url: ''                                                        },
     { name: 'Introduction to Formability of Automotive Sheets',                       issuer: 'Mahindra Technical Academy',               year: '2020', cat: 'engineering',   url: ''                                                        },
@@ -1647,7 +1644,7 @@ const DATA = {
     { name: 'Spreadsheet Modeling',                                                   issuer: 'Harvard Business Publishing',             year: '2024', cat: 'management',    url: ''                                                        },
     { name: 'Mathematics for Management',                                             issuer: 'Harvard Business Publishing',             year: '2024', cat: 'management',    url: ''                                                        },
     { name: 'Digital Transformation',                                                 issuer: 'University of Virginia & BCG · Coursera', year: '2024', cat: 'management',    url: 'https://coursera.org/verify/WAPCL8ZVHGOA'                },
-    { name: 'CAB Leadership Behaviours — Collaborate · Agile · Bold',                issuer: 'Mahindra × Harvard ManageMentor Spark',   year: '2021', cat: 'management',    url: ''                                                        },
+    { name: 'CAB Leadership Behaviours - Collaborate · Agile · Bold',                issuer: 'Mahindra × Harvard ManageMentor Spark',   year: '2021', cat: 'management',    url: ''                                                        },
     { name: 'Logistics & Supply Chain Fundamentals, Design, Operations',              issuer: 'Udemy (Operational Excellence Training)',  year: '2025', cat: 'management',    url: 'https://ude.my/UC-ced251c9-293b-4d26-8147-52441b365299'  },
   ],
 
@@ -1673,13 +1670,13 @@ const DATA = {
       tags:     ['Kanban', 'Product Building', 'Productivity', 'AI-assisted Development'],
     },
     {
-      title:    'Right Idea. Wrong Moment — A Product Story',
+      title:    'Right Idea. Wrong Moment - A Product Story',
       category: 'product-strategy',
       date:     'May 2026',
       sortDate: '24 May 2026',
       type:     'Article',
       readTime: '6 min',
-      excerpt:  'Why Google Glass collapsed despite elite engineering while Meta’s smart glasses now sell in millions, seen through the desirability–viability–feasibility lens. Sometimes timing matters more than the innovation itself.',
+      excerpt:  "Why Google Glass collapsed despite elite engineering while Meta’s smart glasses now sell in millions, seen through the desirability-viability-feasibility lens. Sometimes timing matters more than the innovation itself.",
       url:      'https://www.linkedin.com/pulse/right-idea-wrong-moment-product-story-tushar-joshi-uxdmc',
       tags:     ['Product Strategy', 'Product Management', 'Wearables', 'DVF Framework'],
     },
@@ -1690,7 +1687,7 @@ const DATA = {
       sortDate: '29 Mar 2026',
       type:     'Article',
       readTime: '5 min',
-      excerpt:  'Agentic AI is rewriting the consumer journey. When one prompt can replace five browser tabs, the consideration layer collapses — and Amazon vs Perplexity’s Comet is the first courtroom evidence that the battle has begun.',
+      excerpt:  "Agentic AI is rewriting the consumer journey. When one prompt can replace five browser tabs, the consideration layer collapses - and Amazon vs Perplexity’s Comet is the first courtroom evidence that the battle has begun.",
       url:      'https://www.linkedin.com/pulse/when-customer-journey-disappears-tushar-joshi-6zf4c',
       tags:     ['Agentic AI', 'Product Strategy', 'Consumer Behaviour', 'Digital Transformation'],
     },
@@ -1717,13 +1714,13 @@ const DATA = {
       tags:     ['Data Thinking', 'Statistics', 'Decision Making'],
     },
     {
-      title:    'Automation Isn’t the Answer — Transformation Is',
+      title:    "Automation Isn’t the Answer - Transformation Is",
       category: 'product-strategy',
       date:     'Oct 2025',
       sortDate: '23 Oct 2025',
       type:     'Post',
       readTime: '',
-      excerpt:  'Automating a broken process doesn’t fix it; it scales the problem — the ‘garbage multiplier effect’. Why transformation has to start by asking what we are automating.',
+      excerpt:  "Automating a broken process doesn’t fix it; it scales the problem - the ‘garbage multiplier effect’. Why transformation has to start by asking what we are automating.",
       url:      'https://www.linkedin.com/feed/update/urn:li:activity:7387152076226686976/',
       tags:     ['Digital Transformation', 'Process Design', 'Automation'],
     },
@@ -1761,7 +1758,7 @@ const DATA = {
       tags:     ['Industry 4.0', 'Manufacturing', 'India', 'Automation'],
     },
     {
-      title:    'Microsoft OneNote – Product Study',
+      title:    'Microsoft OneNote - Product Study',
       category: 'product-strategy',
       date:     'Dec 2024',
       sortDate: '5 Dec 2024',
@@ -1796,7 +1793,7 @@ const DATA = {
     {
       title:    'Enchanting Minds: AI’s Impact (Magic & Risks) on Mental Health',
       category: 'ai-tech',
-      date:     'July 2024',
+      date:     'Jul 2024',
       sortDate: '6 Jul 2024',
       type:     'Article',
       readTime: '5 min',
