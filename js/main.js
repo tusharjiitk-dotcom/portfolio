@@ -5,6 +5,8 @@
  * Shared across all pages.
  */
 
+const LAST_UPDATED = '3 Dec 2026';
+
 /* ─────────────────────────────────────────
    INIT
 ───────────────────────────────────────── */
@@ -103,7 +105,7 @@ function renderFooter() {
   el.innerHTML = `
     <footer class="site-footer">
       <div class="container">
-        <span class="footer-copy">© ${new Date().getFullYear()} Tushar Joshi</span>
+        <span class="footer-copy">© ${new Date().getFullYear()} Tushar Joshi · Updated ${LAST_UPDATED}</span>
         <div class="footer-links">
           ${DATA.footer.links.map(l => `<a href="${l.href}" target="_blank">${l.label}</a>`).join('')}
         </div>

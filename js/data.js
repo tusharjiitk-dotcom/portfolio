@@ -99,14 +99,15 @@ const DATA = {
         { icon: '📈', label: 'Impact Measurement' },
       ],
       achievements: [
-        { icon: '🥗', text: 'Driving mission-mode change management for a statewide child-nutrition elimination programme — architecting system inputs, field motivation & assessments, review/monitoring cadences, and district-level ownership structures across Odisha' },
-        { icon: '🌐', text: 'Leading agriculture-sector digital transformation through DPI layers and farmer-centric AI use case activation — advisory personalisation, automation, smart implements, digital twins, AI-based parametric insurance, and AI-driven farmer decision-support systems' },
-        { icon: '🐄', text: 'Led execution of Odisha\'s ₹1,500 Cr dairy mission (Mukhyamantri Kamdhenu Yojana), targeting 2× milk production by FY2030 across the state' },
-        { icon: '🤖', text: 'Drove On-Call AI from PRD to scale-up: a livestock service-booking platform now live in 10 districts of Odisha, with 3.71 lakh+ bookings' },
-        { icon: '📋', text: 'Authored SoWs and RFPs for a ₹9 Cr multi-module digital transformation programme' },
-        { icon: '📊', text: 'Designed A/B experiments and analytics to optimise a farmer advisory helpline\'s engagement model; 1,880-farmer survey, 4 experiments' },
-        { icon: '🌾', text: 'Activated 7+ Agri-AI use cases — crop advisory, weather forecasting, pricing, and insurance — partnering with leading agri-tech and research institutions' },
-        { icon: '🗃️', text: 'Managed 90 lakh+ citizen records with 82% saturation across a multi-source data sanitisation framework integrating Aadhaar and PM-KISAN records' },
+        { icon: '🏛️', text: 'Drive large-scale change through state governance machinery across 74,000+ centres — cascaded goals, roles and reviews' },
+        { icon: '📊', text: 'Led a statewide third-party validation of 5.5 lakh children across 16,000+ centres in 6 weeks, with 3,850 assessors' },
+        { icon: '👥', text: 'Partner the department secretary and senior state leadership on strategic decisions; lead a team of 3 program associates' },
+        { icon: '📋', text: 'Built risk-mitigation plans, contingencies and trackers for statewide rollouts; districts holding monthly reviews rose from 12/30 to 26/30 in a month' },
+        { icon: '🐄', text: 'Owned On-Call AI, a doorstep artificial insemination booking platform, from PRD to statewide scale — now at 14 lakh+ bookings a year' },
+        { icon: '🥛', text: 'Led execution of a ₹1,500 Cr state dairy mission targeting 2× milk production by FY2030' },
+        { icon: '💻', text: 'Scoped a ₹9 Cr, 8-module digital transformation for a state department, with SoWs, RFPs and a rollout plan' },
+        { icon: '🤖', text: 'Anchored the agriculture department\'s AI portfolio — 7+ use cases through a gated pilot-to-scale funnel' },
+        { icon: '🌾', text: 'Designed the data strategy for a 92 lakh-farmer registry (10 linked databases, 3-tier verification) and optimised advisory delivery to 77 lakh+ farmers through 4 A/B experiments' },
       ],
     },
     {
@@ -318,10 +319,52 @@ const DATA = {
   ───────────────────────────────────────── */
   projects: [
     {
+      "id": "nutrition-mission",
+      "title": "Statewide Nutrition Mission - Program Management & Change Management",
+      "category": "work",
+      "result": "🏛️ Statewide · 74,000+ centres",
+      "featured": false,
+      "image": "assets/images/projects/nutrition-mission.webp",
+      "tags": [
+        "Program Management",
+        "Change Management",
+        "Mission-mode Governance",
+        "Risk Management",
+        "Stakeholder Management",
+        "Monitoring & Review"
+      ],
+      "summary": "Program-managing a statewide child-nutrition mission across 74,000+ frontline centres, driving change through the state's own governance machinery.",
+      "detail": {
+        "desc": "Program Manager for a state government's child-nutrition mission, run in mission mode across 74,000+ frontline centres and 30 districts. The work follows a mission framework for change management in government: a clear, outcome-based goal cascaded from state to district to centre; a minimum-but-sufficient set of administrative and technical system inputs; a simple tool for the frontline to track its own progress; field motivation through competition and public recognition, backed by credible independent measurement; rigorous, data-backed reviews at every level; and repeated, simple communication. Institutionalised cascaded reviews at 4 levels - districts holding monthly reviews rose from 12/30 to 26/30 within a month. Built risk-mitigation plans, contingencies and operational trackers for statewide rollouts and drove issues to closure. Lead a team of 3 program associates and work day to day with the department secretary and senior state leadership, coordinating across departments and districts.",
+        "outcome": "Cascaded reviews at 4 levels (12/30 → 26/30 districts in a month) · risk and tracking systems for statewide rollouts · team of 3"
+      }
+    },
+    {
+      "id": "statewide-validation",
+      "title": "Statewide Third-Party Validation of Child Nutrition Outcomes",
+      "category": "work",
+      "result": "📊 5.5L children · 16,000+ centres · 6 weeks",
+      "featured": false,
+      "image": "assets/images/projects/statewide-validation.webp",
+      "tags": [
+        "Program Management",
+        "Field Operations",
+        "Data Quality",
+        "Monitoring & Evaluation",
+        "Stakeholder Coordination",
+        "Risk Management"
+      ],
+      "summary": "Led an independent statewide validation covering 5.5 lakh children across 16,000+ centres in 6 weeks, with 3,850 trained assessors.",
+      "detail": {
+        "desc": "Designed and ran a statewide third-party validation of child-nutrition outcomes - the independent measurement that gives a mission's results credibility with the field. Covered 16,000+ centres and 5.5 lakh children in 6 weeks, using 3,850 student assessors from 187 colleges. Coordinated 3 state departments and aligned state, district and college teams on one operating plan. Set up daily data-quality monitoring - plausibility, duplicate and geotag checks - with same-day corrective action, and turned the findings into insights that shaped the state's next set of interventions.",
+        "outcome": "5.5 lakh children assessed in 6 weeks · daily data-quality checks · insights fed statewide interventions"
+      }
+    },
+    {
       "id": "oncall-ai",
       "title": "On-Call AI - Doorstep Artificial Insemination Booking Platform",
       "category": "work",
-      "result": "🚀 Live · 10 Districts · 3.7L+ Bookings",
+      "result": "🚀 Live statewide · 14L+ bookings/yr",
       "featured": true,
       "image": "assets/images/projects/oncall-ai.webp",
       "tags": [
@@ -333,10 +376,10 @@ const DATA = {
         "Livestock",
         "Odisha"
       ],
-      "summary": "Led product for On-Call AI (Artificial Insemination) - Odisha's centralised platform for booking doorstep AI services through the 155333 helpline, with OTP-verified delivery. 3.7 lakh+ bookings across 10 districts.",
+      "summary": "Led product for On-Call AI (Artificial Insemination) - Odisha's centralised platform for booking doorstep AI services through the 155333 helpline, with OTP-verified delivery. Now live statewide at 14 lakh+ bookings a year.",
       "detail": {
-        "desc": "On-Call AI (Artificial Insemination) is a centralised service booking platform for livestock farmers in Odisha, run by the F&ARD Department under the LEAP programme. A farmer calls the 155333 helpline, the request becomes a ticket auto-assigned to the Gram Panchayat's AI technician, and the service is closed with the farmer's OTP. Piloted in Puri (July 2023) and scaled to 10 districts (January 2024). Owned the product roadmap: authored PRDs and the feature-wise scope for the web portal, AIT mobile app and helpline toolkit, built Figma wireframes, and drove sprint planning and vendor management. Technician incentives are paid quarterly against verified deliveries (5 rounds so far, ~₹27 lakh in round 5).",
-        "outcome": "3.71 lakh bookings, 2,400+ technicians mapped, pregnancy-positive rate up from 28% to ~48% (as of Oct 2025)",
+        "desc": "On-Call AI (Artificial Insemination) is a centralised service booking platform for livestock farmers in Odisha, run by the F&ARD Department under the LEAP programme. A farmer calls the 155333 helpline, the request becomes a ticket auto-assigned to the Gram Panchayat's AI technician, and the service is closed with the farmer's OTP. Piloted in Puri (July 2023), scaled to 10 districts (January 2024) and now live statewide. Owned the product roadmap: authored PRDs and the feature-wise scope for the web portal, AIT mobile app and helpline toolkit, built Figma wireframes, and drove sprint planning and vendor management. Technician incentives are paid quarterly against verified deliveries (5 rounds so far, ~₹27 lakh in round 5).",
+        "outcome": "14 lakh+ bookings a year, live statewide · 2,400+ technicians mapped · pregnancy-positive rate up from 28% to ~48% (as of Oct 2025)",
         "link": "https://olrds.odisha.gov.in/en/on-call-ai/",
         "highlights": [
           {
@@ -345,7 +388,7 @@ const DATA = {
           },
           {
             "label": "Scale",
-            "val": "3.71 lakh bookings · 10 districts · 2,400+ technicians"
+            "val": "14 lakh+ bookings a year, live statewide · 2,400+ technicians"
           },
           {
             "label": "Channel",
@@ -354,6 +397,191 @@ const DATA = {
           {
             "label": "Tools",
             "val": "PRD, Figma, Agile / Sprint Planning"
+          }
+        ]
+      }
+    },
+    {
+      "id": "agri-ai-portfolio",
+      "title": "Agriculture AI Portfolio - 7+ Use Cases, Pilot to Scale",
+      "category": "work",
+      "result": "🤖 7+ AI use cases",
+      "featured": false,
+      "image": "assets/images/projects/agri-ai-portfolio.webp",
+      "tags": [
+        "AI Strategy",
+        "Use-case Evaluation",
+        "Partner Discovery",
+        "Pilot-to-Scale",
+        "AgriTech",
+        "Digital Public Infrastructure"
+      ],
+      "summary": "Anchored a state agriculture department's AI portfolio: 7+ use cases from weather and price forecasting to digital-twin advisories, moved through a gated pilot-to-scale funnel.",
+      "detail": {
+        "desc": "Anchored the AI portfolio of a state agriculture department: partner discovery, use-case evaluation and a gated pilot-to-scale funnel, with milestones tracked for each use case. The portfolio covers: AI voice-bot calls to farmers to verify that scheme inputs were delivered; granular weather-event forecasts; price forecasts for major vegetable crops; localised crop advisories; parametric crop insurance with automated claims triggered by weather events; AI-powered farm mechanisation on a model farm; a farmer decision-support system built on a digital twin of the farm; and AI-based crop and plot verification. Use cases moved at different speeds - some running across districts, others in pilot or scoping.",
+        "outcome": "7+ AI use cases in one portfolio · gated pilot-to-scale funnel · several running across districts"
+      }
+    },
+    {
+      "id": "nsm-npd",
+      "title": "₹100 Cr+ NPD Programme - Tractor Restyling (New Sheet Metal)",
+      "category": "work",
+      "result": "🚜 ₹100 Cr+ · 150+ components",
+      "featured": false,
+      "image": "assets/images/projects/nsm-npd.webp",
+      "tags": [
+        "Program Management",
+        "New Product Development",
+        "DFMEA",
+        "DVP",
+        "Quality",
+        "Benchmarking",
+        "CATIA V5",
+        "Cross-functional Leadership"
+      ],
+      "summary": "Led design and quality delivery of a ₹100 Cr+ tractor restyling programme at Mahindra Swaraj, releasing 150+ components on quality, cost and delivery.",
+      "detail": {
+        "desc": "New Sheet Metal (NSM) was Mahindra Swaraj's programme to restyle its tractor portfolio, including the Swaraj 855 and 744. Led design and quality delivery for the programme: released 150+ components on quality, cost and delivery; owned the product lifecycle from concept to production; built DFMEA-based failure-mode analysis with 85% traceability and design validation plans; and drove 220+ quality-issue closures in 3 weeks by coordinating quality, manufacturing, testing and program management. Benchmarked 5 competitor tractors, drove lightweighting to within 5% of segment weight, built cost-impact models for design changes and pushed component commonality above 80% across tractor families. Mentored 4 CAD engineers and coordinated 5+ cross-functional teams. Recognised with the NSM Excellence Award.",
+        "outcome": "150+ components released · 220+ quality issues closed in 3 weeks · within 5% of segment weight · 80%+ commonality"
+      }
+    },
+    {
+      "id": "farmer-registry-data",
+      "title": "State Farmer Registry - Data Strategy & Sanitisation",
+      "category": "work",
+      "result": "🗂️ 92L farmers · 10 databases",
+      "featured": false,
+      "image": "assets/images/projects/farmer-registry-data.webp",
+      "tags": [
+        "Data Strategy",
+        "Data Governance",
+        "Data Quality",
+        "Digital Public Infrastructure",
+        "SOP Design",
+        "Compliance"
+      ],
+      "summary": "Designed the data strategy for a 92 lakh-farmer state registry: validation, linkages across 10 government databases and a 3-tier verification framework.",
+      "detail": {
+        "desc": "Designed the data strategy for a state farmer registry covering 92 lakh farmers. Built a multi-source data-sanitisation framework that validates records against Aadhaar and PM-KISAN and links them across 10 government databases, with a 3-tier verification framework and field locking to protect verified data; reached 82% record saturation. Wrote the registration process, flowcharts and SOPs for sharecropper farmers, for both Government of India submission and officer use, and reviewed the data-protection and Aadhaar legal requirements the design had to meet.",
+        "outcome": "92 lakh farmers · 10 linked databases · 3-tier verification · 82% saturation"
+      }
+    },
+    {
+      "id": "dept-digital-transformation",
+      "title": "Department Digital Transformation - ₹9 Cr, 8-Module Programme",
+      "category": "work",
+      "result": "💻 ₹9 Cr · 8 modules",
+      "featured": false,
+      "image": "assets/images/projects/dept-digital-transformation.webp",
+      "tags": [
+        "Digital Transformation",
+        "SoW",
+        "RFP",
+        "Solution Scoping",
+        "Vendor Management",
+        "GovTech"
+      ],
+      "summary": "Scoped the end-to-end digital transformation of a state livestock department: 8 modules, SoWs, RFPs and a rollout plan worth ₹9 Cr.",
+      "detail": {
+        "desc": "Scoped the end-to-end digital transformation of a state livestock department, worth about ₹9 Cr. Broke the programme into 8 digital modules (including field service booking and inventory management), and for each wrote a formal scope of work - objective, system design and component-wise specifications - grounded in district field insights. Drafted the RFPs for vendor selection and the phased rollout plan.",
+        "outcome": "₹9 Cr programme scoped · 8 module SoWs · RFPs and rollout plan"
+      }
+    },
+    {
+      "id": "advisory-optimisation",
+      "title": "Farmer Advisory Optimisation - A/B Experiments at Scale",
+      "category": "work",
+      "result": "🧪 77L+ farmers · 4 A/B tests",
+      "featured": false,
+      "image": "assets/images/projects/advisory-optimisation.webp",
+      "tags": [
+        "Experimentation",
+        "A/B Testing",
+        "Survey Design",
+        "Impact Evaluation",
+        "Behavioural Design",
+        "Analytics"
+      ],
+      "summary": "Optimised a state farmer-advisory service reaching 77 lakh+ farmers through 4 A/B experiments, a 1,880-farmer survey and an independent impact evaluation.",
+      "detail": {
+        "desc": "Optimised how a state agriculture advisory service reaches 77 lakh+ farmers. Ran a 1,880-farmer survey to understand engagement, then designed 4 A/B experiments on the advisory calls - for example conversational vs monotone delivery and problem-first vs solution-first scripts - with recordings carefully matched in length so only the variable under test changed. Worked with an independent evaluation partner on the service's impact evaluation.",
+        "outcome": "4 A/B experiments · 1,880-farmer survey · independent impact evaluation"
+      }
+    },
+    {
+      "id": "powerbi",
+      "title": "Power BI Dashboards - NSM Program & Engineering Change Tracking (Swaraj)",
+      "category": "work",
+      "result": "Deployed at M&M",
+      "featured": false,
+      "image": "assets/images/projects/powerbi.webp",
+      "tags": [
+        "Power BI",
+        "Data Visualisation",
+        "Program Management",
+        "DFMEA",
+        "Engineering Change Management"
+      ],
+      "summary": "Built Power BI dashboards at Mahindra Swaraj to track the NSM tractor-styling program across 6 families and engineering change/design-review compliance.",
+      "detail": {
+        "desc": "Independently designed and deployed two Power BI dashboards at Mahindra & Mahindra (Swaraj Division) R&D. (1) NSM dashboard for the program restyling the tractor portfolio: stage status of 6 tractor families (concept to VP1), DFMEA effectiveness by part criticality, open-review-comment (ORC) status by stage, sheet-metal and electrical parts commonality and configurability across families, and weight benchmarks against competitor tractors. (2) Aggregate change dashboard (F22): engineering changes from ECN data by feedback source (sourcing, NPD, quality, R&D, manufacturing, assembly, field quality), alteration rate and release type by project, and design-review adherence and closure days by project and sub-aggregate.",
+        "outcome": "Used for program and design-review tracking across R&D projects",
+        "highlights": [
+          {
+            "label": "Tool",
+            "val": "Microsoft Power BI"
+          },
+          {
+            "label": "Dashboards",
+            "val": "NSM program (6 tractor families) + F22 engineering change"
+          },
+          {
+            "label": "Use",
+            "val": "Program and design-review tracking in R&D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "patent",
+      "title": "Hood Latch Assembly for Tractors - Patent",
+      "category": "work",
+      "result": "📜 Patent Published (2024)",
+      "featured": true,
+      "image": "assets/images/projects/patent.webp",
+      "tags": [
+        "IP",
+        "Patent",
+        "Automotive",
+        "Tractor",
+        "Mechanism Design",
+        "R&D"
+      ],
+      "summary": "Co-inventor of a double-locking hood latch for tractors, filed by Mahindra & Mahindra in 2022 and published in 2024.",
+      "detail": {
+        "desc": "Co-inventor (with Muneet Sharma) of a hood latch assembly for tractors, filed by Mahindra & Mahindra (Swaraj Division). Tractor hoods can unlock from improper locking or be opened by mistake during operation, which can cause serious accidents. The latch adds an independent second lock so the hood stays secured in all conditions, while being lighter, simpler and cheaper than existing latches. The application also covers methods for opening and closing the hood. Indian patent application 202211015024, filed 18 March 2022, published in the Patent Journal (issue 02/2024).",
+        "outcome": "Application 202211015024 · published 2024 · awaiting examination",
+        "link": "https://drive.google.com/file/d/1G1Gi6Muw5GU1iHYXD21rxgQ-Nb1NOlWf/view",
+        "highlights": [
+          {
+            "label": "Application",
+            "val": "202211015024"
+          },
+          {
+            "label": "Filed",
+            "val": "18 March 2022"
+          },
+          {
+            "label": "Published",
+            "val": "2024 (Patent Journal 02/2024)"
+          },
+          {
+            "label": "Status",
+            "val": "Awaiting examination"
+          },
+          {
+            "label": "Applicant",
+            "val": "Mahindra & Mahindra · co-inventor Muneet Sharma"
           }
         ]
       }
@@ -392,6 +620,28 @@ const DATA = {
             "val": "Research Agent → 2-page brief → auto email"
           }
         ]
+      }
+    },
+    {
+      "id": "personal-kanban",
+      "title": "Personal Kanban App - Built with React, Supabase & Vercel",
+      "category": "self",
+      "result": "⚙️ Built & in daily use",
+      "featured": false,
+      "image": "assets/images/projects/personal-kanban.webp",
+      "tags": [
+        "React",
+        "Supabase",
+        "Vercel",
+        "Product Building",
+        "AI-assisted Development",
+        "Kanban"
+      ],
+      "summary": "Wrote my own requirements and built a personal Kanban app with React, Supabase and Vercel, with AI as the engineering partner. 355 tasks tracked.",
+      "detail": {
+        "desc": "Existing tools kept getting in the way - Microsoft Lists was slow to move cards and the Google Sheets canvas kept crashing - so I built my own personal Kanban. As the only user, I wrote the product requirements myself and kept the scope tight: visualise work, limit work in progress, keep moving. Built the interface in React with Supabase as the database and Vercel for deployment, using AI as the engineering partner. Used daily for work, courses, writing and learning.",
+        "outcome": "355 tasks tracked, 272 done",
+        "link": "https://www.linkedin.com/feed/update/urn:li:activity:7473943966090944512/"
       }
     },
     {
@@ -924,84 +1174,6 @@ const DATA = {
           {
             "label": "Prototype cost",
             "val": "~₹2,180"
-          }
-        ]
-      }
-    },
-    {
-      "id": "patent",
-      "title": "Hood Latch Assembly for Tractors - Patent",
-      "category": "work",
-      "result": "📜 Patent Published (2024)",
-      "featured": true,
-      "image": "assets/images/projects/patent.webp",
-      "tags": [
-        "IP",
-        "Patent",
-        "Automotive",
-        "Tractor",
-        "Mechanism Design",
-        "R&D"
-      ],
-      "summary": "Co-inventor of a double-locking hood latch for tractors, filed by Mahindra & Mahindra in 2022 and published in 2024.",
-      "detail": {
-        "desc": "Co-inventor (with Muneet Sharma) of a hood latch assembly for tractors, filed by Mahindra & Mahindra (Swaraj Division). Tractor hoods can unlock from improper locking or be opened by mistake during operation, which can cause serious accidents. The latch adds an independent second lock so the hood stays secured in all conditions, while being lighter, simpler and cheaper than existing latches. The application also covers methods for opening and closing the hood. Indian patent application 202211015024, filed 18 March 2022, published in the Patent Journal (issue 02/2024).",
-        "outcome": "Application 202211015024 · published 2024 · awaiting examination",
-        "link": "https://drive.google.com/file/d/1G1Gi6Muw5GU1iHYXD21rxgQ-Nb1NOlWf/view",
-        "highlights": [
-          {
-            "label": "Application",
-            "val": "202211015024"
-          },
-          {
-            "label": "Filed",
-            "val": "18 March 2022"
-          },
-          {
-            "label": "Published",
-            "val": "2024 (Patent Journal 02/2024)"
-          },
-          {
-            "label": "Status",
-            "val": "Awaiting examination"
-          },
-          {
-            "label": "Applicant",
-            "val": "Mahindra & Mahindra · co-inventor Muneet Sharma"
-          }
-        ]
-      }
-    },
-    {
-      "id": "powerbi",
-      "title": "Power BI Dashboards - NSM Program & Engineering Change Tracking (Swaraj)",
-      "category": "work",
-      "result": "Deployed at M&M",
-      "featured": false,
-      "image": "assets/images/projects/powerbi.webp",
-      "tags": [
-        "Power BI",
-        "Data Visualisation",
-        "Program Management",
-        "DFMEA",
-        "Engineering Change Management"
-      ],
-      "summary": "Built Power BI dashboards at Mahindra Swaraj to track the NSM tractor-styling program across 6 families and engineering change/design-review compliance.",
-      "detail": {
-        "desc": "Independently designed and deployed two Power BI dashboards at Mahindra & Mahindra (Swaraj Division) R&D. (1) NSM dashboard for the program restyling the tractor portfolio: stage status of 6 tractor families (concept to VP1), DFMEA effectiveness by part criticality, open-review-comment (ORC) status by stage, sheet-metal and electrical parts commonality and configurability across families, and weight benchmarks against competitor tractors. (2) Aggregate change dashboard (F22): engineering changes from ECN data by feedback source (sourcing, NPD, quality, R&D, manufacturing, assembly, field quality), alteration rate and release type by project, and design-review adherence and closure days by project and sub-aggregate.",
-        "outcome": "Used for program and design-review tracking across R&D projects",
-        "highlights": [
-          {
-            "label": "Tool",
-            "val": "Microsoft Power BI"
-          },
-          {
-            "label": "Dashboards",
-            "val": "NSM program (6 tractor families) + F22 engineering change"
-          },
-          {
-            "label": "Use",
-            "val": "Program and design-review tracking in R&D"
           }
         ]
       }
